@@ -1,0 +1,1 @@
+Q1. Explain CRC-based error detection with an example. Q1. Explain CRC-based 
