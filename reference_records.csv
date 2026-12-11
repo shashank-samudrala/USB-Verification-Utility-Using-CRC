@@ -1,0 +1,4 @@
+record_id,filename,datetime,reference_crc32,input_type,remarks
+lecture_notes_unit1.txt,lecture_notes_unit1.txt,2026-09-05 21:00:00,326612A4,text file,original lecture notes
+lab_attendance.csv,lab_attendance.csv,2026-09-05 21:00:00,28499CA7,CSV record,student attendance and marks
+question_paper.txt,question_paper.txt,2026-09-05 21:00:00,2397097B,text file,midterm question paper

@@ -1,0 +1,6 @@
+filename,error_simulated,reference_crc32,current_crc32,status
+lecture_notes_unit1.txt,1 character changed,326612A4,67536694,CORRUPTED
+lab_attendance.csv,1 numeric value modified,28499CA7,65A19CC0,CORRUPTED
+question_paper.txt,message truncated (interrupted copy),2397097B,FC4E2803,CORRUPTED
+lab_attendance_clean.csv,none (clean copy),28499CA7,28499CA7,VALID
+question_paper_RENAMED.txt,rename only,2397097B,2397097B,VALID
